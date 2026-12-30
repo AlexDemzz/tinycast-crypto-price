@@ -1,0 +1,48 @@
+{
+  "id": "crypto-price",
+  "name": "Crypto Price",
+  "version": "0.1.0",
+  "description": "Follow crypto prices in the launcher and the menu bar.",
+  "author": { "name": "Alexandre Joly", "github": "AlexDemzz" },
+  "categories": ["finance"],
+  "icon": { "symbol": "bitcoinsign", "tint": "orange" },
+  "permissions": ["network"],
+  "preferences": [
+    {
+      "name": "coins",
+      "title": "Coins",
+      "type": "text",
+      "description": "Symbols separated by spaces. Those before the | are shown in the menu bar.",
+      "default": "BTC | ETH BNB SOL XRP"
+    },
+    {
+      "name": "currency",
+      "title": "Currency",
+      "type": "dropdown",
+      "options": ["EUR", "USD", "GBP", "CHF", "CAD", "AUD", "JPY", "BRL", "INR"],
+      "default": "EUR"
+    }
+  ],
+  "commands": [
+    {
+      "name": "prices",
+      "title": "Crypto Prices",
+      "mode": "view",
+      "keywords": ["bitcoin", "btc", "ethereum", "eth", "coin", "coingecko"]
+    },
+    {
+      "name": "menu",
+      "title": "Crypto Price in Menu Bar",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "shows-change",
+          "title": "Show the 24h change in the menu bar",
+          "type": "checkbox",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
